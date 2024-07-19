@@ -1,7 +1,3 @@
-## MUTN Wiki
-
-Crossed out items have not yet been added to the wiki.
-
 ### MUTN-specific Information
 [Installation](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/install.md)
 
