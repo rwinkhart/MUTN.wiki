@@ -1,23 +1,10 @@
-### MUTN-specific Information
-[Installation](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/install.md)
+### MUTN Wiki
+[Installation](https://github.com/rwinkhart/MUTN/blob/main/wiki/install.md)
 
-[Building](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/build.md)
+[Building](https://github.com/rwinkhart/MUTN/blob/main/wiki/build.md)
 
-[Setup/Usage](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/usage.md)
+[Setup/Usage](https://github.com/rwinkhart/MUTN/blob/main/wiki/usage.md)
 
-[Shell Completions Troubleshooting](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/completions.md)
+[Shell Completions Troubleshooting](https://github.com/rwinkhart/MUTN/blob/main/wiki/completions.md)
 
-[Known Bugs](https://github.com/rwinkhart/MUTN/blob/main/wiki/MUTN/bugs.md)
-
----
-
-### libmutton Information (will likely be moved to libmutton repository in the future)
-[Planned Breaking Changes](https://github.com/rwinkhart/MUTN/blob/main/wiki/libmutton/breaking.md)
-
-[Migrating From Other Password Managers](https://github.com/rwinkhart/MUTN/blob/main/wiki/libmutton/migration.md)
-
-[Clipboard Troubleshooting](https://github.com/rwinkhart/MUTN/blob/main/wiki/libmutton/clipboard.md)
-
-[Developer Guide](https://github.com/rwinkhart/MUTN/blob/main/wiki/libmutton/developers.md)
-
-[Known Bugs](https://github.com/rwinkhart/MUTN/blob/main/wiki/libmutton/bugs.md)
+[Known Bugs](https://github.com/rwinkhart/MUTN/blob/main/wiki/bugs.md)
